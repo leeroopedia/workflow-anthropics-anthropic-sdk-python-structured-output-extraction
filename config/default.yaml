@@ -1,0 +1,16 @@
+# Default configuration for structured output extraction
+#
+# Override via environment variables or CLI arguments.
+
+# Claude model settings
+model: "claude-sonnet-4-5"
+max_tokens: 1024
+
+# Extraction settings
+default_schema: "order"
+
+# Available schemas:
+#   order           - Simple single-item order (product_name, price, quantity)
+#   order_detailed  - Multi-item order with customer info and shipping
+#   entity          - Entity extraction (people, organizations, locations, dates)
+#   sentiment       - Sentiment analysis with confidence score
